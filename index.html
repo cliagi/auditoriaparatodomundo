@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Auditoria para Todos - Especialistas em auditoria de alto desempenho, governança e controle. Conteúdo acadêmico e profissional para excelência em auditoria.">
+    <meta name="keywords" content="auditoria, governança, controle, alto desempenho, auditoria acadêmica, compliance, gestão de riscos">
+    <meta name="author" content="Cesar Augusto Liagi">
+    <meta name="robots" content="index, follow">
+    
+    <title>Auditoria para Todos | Excelência em Governança e Controle</title>
+    
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #2c3e50;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+            animation: fadeInDown 1s ease;
+        }
+
+        header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+            animation: fadeInUp 1s ease;
+        }
+
+        nav {
+            background: #2c3e50;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            padding: 15px 25px;
+            display: inline-block;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+
+        nav ul li a:hover {
+            background: #34495e;
+            transform: translateY(-2px);
+        }
+
+        section {
+            background: white;
+            margin: 40px 0;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+        }
+
+        section:hover {
+            transform: translateY(-5px);
+        }
+
+        h2 {
+            color: #2a5298;
+            font-size: 2em;
+            margin-bottom: 20px;
+            border-left: 5px solid #2a5298;
+            padding-left: 20px;
+        }
+
+        h3 {
+            color: #34495e;
+            margin: 20px 0 10px 0;
+            font-size: 1.3em;
+        }
+
+        .cards-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 10px;
+            border-left: 4px solid #2a5298;
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transform: translateX(5px);
+        }
+
+        .book-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-align: center;
+            padding: 50px;
+            border-radius: 10px;
+            margin: 40px 0;
+        }
+
+        .book-button {
+            display: inline-block;
+            background: #ff6b6b;
+            color: white;
+            padding: 15px 40px;
+            font-size: 1.2em;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 50px;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .book-button:hover {
+            background: #ff4757;
+            transform: scale(1.05);
+        }
+
+        .metrics {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .metric-item {
+            text-align: center;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 10px;
+        }
+
+        .metric-number {
+            font-size: 2.5em;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 40px 0;
+            margin-top: 60px;
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @media (max-width: 768px) {
+            header h1 { font-size: 2em; }
+            section { padding: 20px; }
+            nav ul li a { padding: 10px 15px; font-size: 0.9em; }
+            h2 { font-size: 1.5em; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <h1>📊 Auditoria para Todos</h1>
+        <p>Excelência em Governança, Controle e Alto Desempenho</p>
+    </div>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#servicos">Áreas de Atuação</a></li>
+        <li><a href="#academico">Perspectiva Acadêmica</a></li>
+        <li><a href="#desempenho">Alto Desempenho</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+    
+    <section id="sobre">
+        <h2>🎯 Sobre Nós</h2>
+        <p><strong>Auditoria para Todos</strong> é uma plataforma dedicada à democratização do conhecimento em auditoria, governança e controle. Com uma abordagem que integra excelência profissional e rigor acadêmico, oferecemos soluções inovadoras para organizações que buscam alto desempenho e conformidade estrutural.</p>
+        <p>Nossa missão é transformar a auditoria em uma ferramenta estratégica para o desenvolvimento organizacional, combinando as melhores práticas do mercado com fundamentação teórica sólida e aplicações práticas de alto impacto.</p>
+    </section>
+
+    <div class="metrics">
+        <div class="metric-item"><div class="metric-number">10+</div><div>Anos de Experiência</div></div>
+        <div class="metric-item"><div class="metric-number">500+</div><div>Projetos Concluídos</div></div>
+        <div class="metric-item"><div class="metric-number">98%</div><div>Taxa de Satisfação</div></div>
+        <div class="metric-item"><div class="metric-number">50+</div><div>Publicações Acadêmicas</div></div>
+    </div>
+
+    <section id="servicos">
+        <h2>⚡ Áreas de Atuação Profissional</h2>
+        <div class="cards-container">
+            <div class="card"><h3>📋 Auditoria de Alto Desempenho</h3><p>Metodologias avançadas para avaliação de processos e otimização de resultados.</p></div>
+            <div class="card"><h3>🏛️ Governança Corporativa</h3><p>Implementação de estruturas de governança alinhadas às melhores práticas.</p></div>
+            <div class="card"><h3>⚖️ Controle e Compliance</h3><p>Sistemas de controle interno e programas de compliance.</p></div>
+            <div class="card"><h3>📊 Gestão de Riscos</h3><p>Metodologias para identificação e tratamento de riscos.</p></div>
+        </div>
+    </section>
+
+    <section id="academico">
+        <h2>📚 Perspectiva Acadêmica</h2>
+        <div class="cards-container">
+            <div class="card"><h3>🔬 Pesquisa Aplicada</h3><p>Produção científica com foco em desafios contemporâneos da auditoria.</p></div>
+            <div class="card"><h3>🎓 Formação Continuada</h3><p>Cursos e programas de capacitação para auditores.</p></div>
+            <div class="card"><h3>📖 Publicações Especializadas</h3><p>Artigos e livros que contribuem para o avanço do conhecimento.</p></div>
+        </div>
+    </section>
+
+    <section id="desempenho">
+        <h2>🚀 Metodologia de Alto Desempenho</h2>
+        <div class="cards-container">
+            <div class="card"><h3>🎯 Análise Estratégica</h3><p>Diagnóstico preciso com foco em resultados mensuráveis.</p></div>
+            <div class="card"><h3>⚙️ Implementação Ágil</h3><p>Metodologias ágeis aplicadas à auditoria.</p></div>
+            <div class="card"><h3>📈 Monitoramento Contínuo</h3><p>Sistemas de indicadores para acompanhamento em tempo real.</p></div>
+        </div>
+    </section>
+
+    <div class="book-section">
+        <h2>📖 Aprofunde Seus Conhecimentos</h2>
+        <p>Descubra uma abordagem inovadora sobre governança, controle e os desafios estruturais do Estado na obra do especialista Cesar Augusto Liagi.</p>
+        <p style="margin-top: 15px; font-style: italic;">"Governança e Controle: Desafios Estruturais do Estado"</p>
+        <a href="https://www.amazon.com.br/Governan%C3%A7a-Controle-Desafios-Estruturais-Estado-ebook/dp/B0GTXD5PMP" class="book-button" target="_blank" rel="noopener noreferrer">📚 BOA LEITURA - Adquira o Livro →</a>
+    </div>
+</div>
+
+<footer>
+    <div class="container">
+        <p><strong>Auditoria para Todos</strong> | Excelência em Governança, Controle e Alto Desempenho</p>
+        <p>© 2026 - Compromisso com a transparência, integridade e desenvolvimento organizacional</p>
+        <p>Cesar Augusto Liagi - Especialista em Auditoria, Governança e Controle</p>
+    </div>
+</footer>
+
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Auditoria para Todos",
+    "url": "https://cliagi.github.io/auditoriaparatodos",
+    "description": "Plataforma especializada em auditoria, governança e controle",
+    "author": {"@type": "Person", "name": "Cesar Augusto Liagi"}
+}
+</script>
+</body>
+</html>
